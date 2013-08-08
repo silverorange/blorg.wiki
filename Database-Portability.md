@@ -37,7 +37,7 @@ Table Definition Issues
 -----------------------
  * In many tables there is a column named ```show```. Show is a reserved word
    in MySQL and when used as a column name will cause a syntax error. Example
-   [SiteArticle](https://github.com/silverorange/site/blob/master/sql/tables/Article.sql).
+   [SiteArticle](https://github.com/silverorange/site/blob/master/sql/pgsql/tables/Article.sql).
    This was fixed by renaming columns from ```show``` to ```visible```.
  * Tables that contain two or more columns that default to
    ```CURRENT_TIMESTAMP```. The MySQL parser complains with: _Incorrect table
