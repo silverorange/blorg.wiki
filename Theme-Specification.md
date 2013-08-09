@@ -46,7 +46,7 @@ Directory Structure
 ===================
 All files and directories are optional unless otherwise specified.
 
- * **themes/[''shortname'']/**
+ * **themes/ _shortname_ /**
    * **manifest.xml** - Required. Includes title, shortname, description,
      author and license.
    * **thumbnail.png** - Required. Must be 150px by 100px.
@@ -61,18 +61,18 @@ All files and directories are optional unless otherwise specified.
      * **favicon.ico** - If this file exists, it is used by the base layout.
        Note: A custom layout class may override this behavior.
    * **layouts/**
-     * **[''CamelCaseShortname'']Layout.php** - If this file exists, it is
+     * **_CamelCaseShortname_ Layout.php** - If this file exists, it is
        used as the layout class for all pages. It must contain a PHP class of
        the same name as the file. For example, a theme with the shortname
-       ''aov'' theme would use the filename ''AovLayout.php'' and the class
-       name ''AovLayout''. The layout must be a subclass of BlorgyLayout.
+       _aov_ theme would use the filename _AovLayout.php_ and the class
+       name _AovLayout_. The layout must be a subclass of BlorgyLayout.
      * **xhtml/**
        * **template.php** - If this file exists, it is used as the xhtml
          template for all pages.
    * **views/**
-     * **[''CamelCaseShortname'']AuthorView.php**
-     * **[''CamelCaseShortname'']PostView.php**
-     * **[''CamelCaseShortname'']CommentView.php**
+     * **_CamelCaseShortname AuthorView.php**
+     * **_CamelCaseShortname PostView.php**
+     * **_CamelCaseShortname CommentView.php**
 
 Distribution Format
 ===================
