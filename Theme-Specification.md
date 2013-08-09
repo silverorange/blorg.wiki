@@ -70,9 +70,9 @@ All files and directories are optional unless otherwise specified.
        * **template.php** - If this file exists, it is used as the xhtml
          template for all pages.
    * **views/**
-     * **_CamelCaseShortname AuthorView.php**
-     * **_CamelCaseShortname PostView.php**
-     * **_CamelCaseShortname CommentView.php**
+     * **_CamelCaseShortname_ AuthorView.php**
+     * **_CamelCaseShortname_ PostView.php**
+     * **_CamelCaseShortname_ CommentView.php**
 
 Distribution Format
 ===================
