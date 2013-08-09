@@ -1,15 +1,15 @@
 Login
 -----
-[[/images/login-thumb.png]]
+[[/images/login.png]]
 
 New Post
 --------
-[[/images/post-edit-thumb.png]]
+[[/images/post-edit.png]]
 
 Post Files and Attachments
 --------------------------
-[[/images/file-upload-thumb.png]]
+[[/images/file-upload.png]]
 
 Selecting a Theme
 -----------------
-[[/images/theme-select-thumb.png]]
+[[/images/theme-select.png]]
