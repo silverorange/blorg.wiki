@@ -15,33 +15,36 @@ Tables
 This table contains gadgets selected for a particular site instance, and the
 order in which the gadgets should be displayed on the sidebar.
 
-|| ''!GadgetInstance'' || ||
-|| id                  || '''primary key''' id is primary key to allow more than one of the same gadget in a site instance ||
-|| instance            || '''references Instance(id)''' the site instance ||
-|| gadget              || string containing the class name of the gadget  ||
-|| displayorder        || order of sidebar gadgets for the site instance  ||
+| _GadgetInstance_ |                                                |
+|------------------|------------------------------------------------|
+| id               | **primary key** id is primary key to allow more than one of the same gadget in a site instance |
+| instance         | **references Instance(id)** the site instance  |
+| gadget           | string containing the class name of the gadget |
+| displayorder     | order of sidebar gadgets for the site instance |
 
 This table contains setting values for a gadget instance.
 
-|| ''!GadgetSetting'' || ||
-|| gadget_instance || '''references !GadgetInstance(id)'''                                 ||
-|| name            || the name of the setting (should correspond to a gadget setting name) ||
-|| value           || the value of the setting for the gadget instance                     ||
+| _GadgetSetting_ |                                                                      |
+|-----------------|----------------------------------------------------------------------|
+| gadget_instance | **references GadgetInstance(id)**                                    |
+| name            | the name of the setting (should correspond to a gadget setting name) |
+| value           | the value of the setting for the gadget instance                     |
 
 Objects
 =======
+| _BlorgGadget_    | extends SwatUIObject |
+|------------------|----------------------------------------------------------
+| gadget_instance  | a SwatDBDataObject representing a BlorgGadgetInstance row
+| app              | a reference to the application. This allows access to the db, instance, configuration, etc from within the gadget.
+| settings         | an array of defined settings
+| values           | an array of setting values. These are loaded through the gadget instance.
 
-|| ''!BlorgGadget'' || extends SwatUIObject ||
-|| gadget_instance  || a SwatDBDataObject representing a BlorgGadgetInstance row ||
-|| app              || a reference to the application. This allows access to the db, instance, configuration, etc from within the gadget. ||
-|| settings         || an array of defined settings ||
-|| values           || an array of setting values. These are loaded through the gadget intsance. ||
-
-|| ''!BlorgGadgetSetting'' || ||
-|| name    || programmatic name ||
-|| title   || title for display in a settings editor ||
-|| type    || ||
-|| default || ||
+| _BlorgGadgetSetting_ |                                        |
+|----------------------|----------------------------------------|
+| name                 | programmatic name                      |
+| title                | title for display in a settings editor |
+| type                 |                                        |
+| default              |                                        |
 
 Directory Structure
 ===================
