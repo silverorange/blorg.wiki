@@ -1,4 +1,4 @@
-Blörg uses [MDB2](http://pear.php.net/package/MDB2 PEAR) as a database
+Blörg uses [MDB2](http://pear.php.net/package/MDB2) PEAR as a database
 abstraction layer. This should, in theory, enable Blörg to run on
 multiple databases.
 
